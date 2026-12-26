@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="container section"><div className="card" style={{padding:30}}>Loading Equipora…</div></main>}

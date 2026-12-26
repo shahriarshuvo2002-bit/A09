@@ -1,0 +1,3 @@
+"use client";
+import {createContext,useContext,useEffect,useState} from 'react';
+const C=createContext(null);export function Providers({children}){const [auth,setAuth]=useState(null);useEffect(()=>{const token=localStorage.getItem('equipora_token');const user=localStorage.getItem('equipora_user');if(token&&user)setAuth({token,user:JSON.parse(user)})},[]);const login=data=>{localStorage.setItem('equipora_token',data.token);localStorage.setItem('equipora_user',JSON.stringify(data.user));setAuth(data)};const logout=()=>{localStorage.removeItem('equipora_token');localStorage.removeItem('equipora_user');setAuth(null)};return <C.Provider value={{auth,login,logout}}>{children}</C.Provider>}export const useAuth=()=>useContext(C);

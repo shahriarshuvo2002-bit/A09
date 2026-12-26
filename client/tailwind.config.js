@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+module.exports={content:['./app/**/*.{js,jsx}','./components/**/*.{js,jsx}'],theme:{extend:{colors:{ink:'#14231f',forest:'#176b52',lime:'#c7f36b',mist:'#f4f7f3'}}},plugins:[]};

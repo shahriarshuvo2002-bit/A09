@@ -1,0 +1,1 @@
+"use client";export default function Error({reset}){return <main className="container section"><div className="card" style={{padding:30}}><h1>Something went wrong</h1><p className="muted">Please try again. If the problem continues, check the API configuration.</p><button className="btn" onClick={()=>reset()}>Try again</button></div></main>}
